@@ -2,6 +2,7 @@ import Foundation
 import Combine
 
 /// Dependency Injection container that wires all services and view models.
+@MainActor
 final class AppDependencies: ObservableObject {
     // MARK: - Services
     let networkService: NetworkServiceProtocol
